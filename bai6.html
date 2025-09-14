@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function task1(callback) {
+            setTimeout(() => {
+                console.log("task 1 finished");
+                callback()
+            }, 1000);
+        }
+        function task2(callback) {
+            setTimeout(() => {
+                console.log("task 2 finished");
+                callback()
+            }, 1000);
+        }
+        function task3() {
+            setTimeout(() => {
+                console.log("task 3 finished");
+            }, 1000);
+        }
+        function display() {
+            task1(function () {
+                task2(function () {
+                    task3();
+                });
+            });
+        }
+        display()
+    </script>
+</body>
+
+</html>

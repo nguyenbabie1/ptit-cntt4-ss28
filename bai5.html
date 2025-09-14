@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        function checkCondition(condition, callback) {
+            setTimeout(() => {
+                callback(condition)
+            }, 1000)
+        }
+        function result(result) {
+            if (result) {
+                console.log("dk tra ve ", true);
+
+            } else if (false) {
+                console.log("dk tra ve ", false);
+
+            }
+        }
+        checkCondition(true, result)
+        checkCondition(false, result)
+    </script>
+</body>
+
+</html>
